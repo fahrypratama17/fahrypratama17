@@ -1,10 +1,14 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=3ECF8E&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Fahry+%F0%9F%91%8B;Computer+Science+Student+%F0%9F%8E%93;Professional+Bug+Creator+%F0%9F%90%9B;...and+occasional+Bug+Fixer+%F0%9F%94%A8;Ctrl%2BC+%2B+Ctrl%2BV+Enthusiast+%F0%9F%93%8B" alt="Typing SVG" />
+<img src="./assets/ascii-portrait-scan.gif" width="280" alt="Fahry's animated ASCII portrait" />
 
-<img src="https://komarev.com/ghpvc/?username=fahrypratama17&style=for-the-badge&color=3ECF8E&label=HUMANS+WHO+SCROLLED+HERE" alt="visitors" />
+  <h1>Hi, I'm Fahry.</h1>
 
-**⚠️ WARNING: This README contains clickable things. Yes, really. Go ahead, touch them.**
+  <p><strong>Computer Science Student · Software Developer</strong></p>
+
+  <p>Professional Bug Creator &amp; Occasional Bug Fixer.</p>
+
+<img src="https://komarev.com/ghpvc/?username=fahrypratama17&style=for-the-badge&color=3ECF8E&label=HUMANS+WHO+SCROLLED+HERE" alt="Visitors" />
 
 </div>
 
@@ -37,7 +41,7 @@ rm: cannot remove '/bugs': Device or resource busy (they are load-bearing)
 <div align="center">
 
 **You have entered `fahrypratama17`'s profile. A wild developer appears!**
-**What do you do?** *(click a path below — I dare you)*
+**What do you do?** _(click a path below — I dare you)_
 
 </div>
 
@@ -48,11 +52,11 @@ rm: cannot remove '/bugs': Device or resource busy (they are load-bearing)
 
 Bold move. Respect. 🫡
 
-You deal **12 damage**. I take it personally but also fix the bug at 2AM while whispering *"they were right."*
+You deal **12 damage**. I take it personally but also fix the bug at 2AM while whispering _"they were right."_
 
 👉 [**Throw the first punch (open an issue)**](https://github.com/fahrypratama17/fahrypratama17/issues/new?title=Your%20code%20is%20...&body=Hi%20Fahry,%20I%20have%20reviewed%20your%20work%20and%20I%20have%20feelings.)
 
-**Achievement unlocked:** 🏆 *Code Critic* — you gave feedback instead of silently judging. Rare.
+**Achievement unlocked:** 🏆 _Code Critic_ — you gave feedback instead of silently judging. Rare.
 
 </details>
 
@@ -85,11 +89,11 @@ Wow. Communication. In 2026. Brave.
 I reply to messages faster than my code passes CI on the first try.
 (so... eventually 😅)
 
-| Channel | Response time | Vibe |
-|---|---|---|
-| [📧 Gmail](mailto:m.fahry.pratama.putra@gmail.com) | ~24h | formal-ish, emoji rationed |
-| [💼 LinkedIn](https://www.linkedin.com/in/muhamad-fahry-pratama-putra-05a2a8322/) | ~48h | corporate mode activated 👔 |
-| [🐙 GitHub](https://github.com/fahrypratama17) | instant | my natural habitat |
+| Channel                                                                           | Response time | Vibe                        |
+| --------------------------------------------------------------------------------- | ------------- | --------------------------- |
+| [📧 Gmail](mailto:m.fahry.pratama.putra@gmail.com)                                | ~24h          | formal-ish, emoji rationed  |
+| [💼 LinkedIn](https://www.linkedin.com/in/muhamad-fahry-pratama-putra-05a2a8322/) | ~48h          | corporate mode activated 👔 |
+| [🐙 GitHub](https://github.com/fahrypratama17)                                    | instant       | my natural habitat          |
 
 </details>
 
@@ -120,7 +124,7 @@ Developer's productivity: **+300%**
 Developer's willingness to help with your project: **MAXIMUM**
 Chance of getting a free code review: **now 94%**
 
-*Fahry used **GRATITUDE**. It's super effective!*
+_Fahry used **GRATITUDE**. It's super effective!_
 
 </details>
 
@@ -130,15 +134,15 @@ Chance of getting a free code review: **now 94%**
 
 <div align="center">
 
-| | |
-|---|---|
-| **Class** | Full-Stack Wanderer 🧭 |
-| **Level** | CS Student (respawns every semester) |
-| **Weapon** | Mechanical keyboard, questionably loud ⌨️ |
-| **Armor** | Hoodie. Always the hoodie. 🧥 |
-| **Mana source** | Coffee ☕ + Stack Overflow 🔮 |
-| **Weakness** | CSS centering, merge conflicts, "it works on my machine" |
-| **Special move** | `git commit -m "fix"` (x47 in a row) |
+|                  |                                                          |
+| ---------------- | -------------------------------------------------------- |
+| **Class**        | Full-Stack Wanderer 🧭                                   |
+| **Level**        | CS Student (respawns every semester)                     |
+| **Weapon**       | Mechanical keyboard, questionably loud ⌨️                |
+| **Armor**        | Hoodie. Always the hoodie. 🧥                            |
+| **Mana source**  | Coffee ☕ + Stack Overflow 🔮                            |
+| **Weakness**     | CSS centering, merge conflicts, "it works on my machine" |
+| **Special move** | `git commit -m "fix"` (x47 in a row)                     |
 
 </div>
 
@@ -174,7 +178,7 @@ Sleep             ██░░░░░░░░░░░░░░░░░░�
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
-> *JavaScript is yellow because it warns you. Heed the warning.* ⚠️
+> _JavaScript is yellow because it warns you. Heed the warning._ ⚠️
 
 </details>
 
@@ -188,7 +192,7 @@ Sleep             ██░░░░░░░░░░░░░░░░░░�
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-> *`node_modules` is not a folder. It's a lifestyle, and it weighs 1.2GB.* 📦
+> _`node_modules` is not a folder. It's a lifestyle, and it weighs 1.2GB._ 📦
 
 </details>
 
@@ -201,7 +205,7 @@ Sleep             ██░░░░░░░░░░░░░░░░░░�
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 
-> *I have never run `DROP TABLE` in production. I have never run `DROP TABLE` in production. I have—* 😰
+> _I have never run `DROP TABLE` in production. I have never run `DROP TABLE` in production. I have—_ 😰
 
 </details>
 
@@ -229,7 +233,7 @@ Sleep             ██░░░░░░░░░░░░░░░░░░�
 ![WebStorm](https://img.shields.io/badge/WebStorm-07C3F2?style=for-the-badge&logo=webstorm&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 
-> *My RAM has filed a formal complaint. It has been ignored.* 🫠
+> _My RAM has filed a formal complaint. It has been ignored._ 🫠
 
 </details>
 
@@ -237,7 +241,7 @@ Sleep             ██░░░░░░░░░░░░░░░░░░�
 
 ## 🧠 QUIZ TIME — How Well Do You Know Developers?
 
-*Guess first. Then click. No cheating — the honor system is all we have.*
+_Guess first. Then click. No cheating — the honor system is all we have._
 
 <details>
 <summary><b>❓ Q1: What's the hardest problem in computer science?</b></summary>
@@ -248,7 +252,7 @@ Sleep             ██░░░░░░░░░░░░░░░░░░�
 >
 > That's **3** problems? No. That's **2** problems. 😎
 >
-> *(if you got this, we're friends now)*
+> _(if you got this, we're friends now)_
 
 </details>
 
@@ -295,18 +299,18 @@ Sleep             ██░░░░░░░░░░░░░░░░░░�
 
 ## 🗳️ VOTE: What Should I Build Next?
 
-*Pick one. Your click literally decides my next weekend.* 🫠
+_Pick one. Your click literally decides my next weekend._ 🫠
 
-| Vote | Project Idea | Chaos Level |
-|:---:|---|:---:|
-| [🗳️ Vote](https://github.com/fahrypratama17/fahrypratama17/issues/new?title=VOTE:%20AI%20thing&body=Build%20the%20AI%20thing.%20Trust%20me.) | 🤖 An AI that judges my own commit messages | 🌶️🌶️🌶️ |
-| [🗳️ Vote](https://github.com/fahrypratama17/fahrypratama17/issues/new?title=VOTE:%20Flutter%20app&body=Build%20the%20Flutter%20app.) | 📱 A Flutter app nobody asked for (yet) | 🌶️🌶️ |
-| [🗳️ Vote](https://github.com/fahrypratama17/fahrypratama17/issues/new?title=VOTE:%20Laravel%20thing&body=Build%20the%20Laravel%20thing.) | 🐘 A Laravel API with suspiciously clean code | 🌶️ |
-| [🗳️ Vote](https://github.com/fahrypratama17/fahrypratama17/issues/new?title=VOTE:%20Sleep&body=Please%20sleep.) | 😴 Sleep. Just... sleep. | 💀 |
+|                                                                     Vote                                                                     | Project Idea                                  | Chaos Level |
+| :------------------------------------------------------------------------------------------------------------------------------------------: | --------------------------------------------- | :---------: |
+| [🗳️ Vote](https://github.com/fahrypratama17/fahrypratama17/issues/new?title=VOTE:%20AI%20thing&body=Build%20the%20AI%20thing.%20Trust%20me.) | 🤖 An AI that judges my own commit messages   |   🌶️🌶️🌶️    |
+|     [🗳️ Vote](https://github.com/fahrypratama17/fahrypratama17/issues/new?title=VOTE:%20Flutter%20app&body=Build%20the%20Flutter%20app.)     | 📱 A Flutter app nobody asked for (yet)       |    🌶️🌶️     |
+|   [🗳️ Vote](https://github.com/fahrypratama17/fahrypratama17/issues/new?title=VOTE:%20Laravel%20thing&body=Build%20the%20Laravel%20thing.)   | 🐘 A Laravel API with suspiciously clean code |     🌶️      |
+|               [🗳️ Vote](https://github.com/fahrypratama17/fahrypratama17/issues/new?title=VOTE:%20Sleep&body=Please%20sleep.)                | 😴 Sleep. Just... sleep.                      |     💀      |
 
 ---
 
-## 📊 GitHub Statistics *(the numbers that judge me daily)*
+## 📊 GitHub Statistics _(the numbers that judge me daily)_
 
 <div align="center">
   <img align="center" src="https://github-readme-streak-stats-eight.vercel.app/?user=fahrypratama17&theme=vue-dark" width="51%" />
@@ -319,7 +323,7 @@ Sleep             ██░░░░░░░░░░░░░░░░░░�
 
 <div align="center">
 
-*If the streak looks broken, it was a strategic rest day. Seven of them. In a row.* 🏖️
+_If the streak looks broken, it was a strategic rest day. Seven of them. In a row._ 🏖️
 
 </div>
 
@@ -371,14 +375,14 @@ I'll know you're one of the 0.1% who clicked the egg. 🥚
 
 <br>
 
-> ✨ *"Keep learning, keep building, and create software that delivers meaningful value."*
+> ✨ _"Keep learning, keep building, and create software that delivers meaningful value."_
 > — me, at 2PM
 >
-> 💀 *"why is it undefined"*
+> 💀 _"why is it undefined"_
 > — also me, at 2AM
 
 <br>
 
-**Thanks for visiting!** ⭐ *Stars are free. Compliments are free. Bug reports are... character building.*
+**Thanks for visiting!** ⭐ _Stars are free. Compliments are free. Bug reports are... character building._
 
 </div>
