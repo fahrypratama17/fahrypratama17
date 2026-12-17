@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 402" width="960" height="402" role="img" aria-labelledby="title desc">
+  <title id="title">Whoami — Fahry Pratama</title>
+  <desc id="desc">Computer science student and software developer, focused on web development, currently exploring AI and machine learning.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0B1420"/><stop offset="1" stop-color="#0B1119"/></linearGradient>
+    <linearGradient id="rule" x1="0" x2="1"><stop stop-color="#39C7AC"/><stop offset=".6" stop-color="#2C5863"/><stop offset="1" stop-color="#1A2532"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="958" height="400" rx="14" fill="url(#bg)" stroke="#263746" stroke-width="2"/>
+  <rect x="1" y="1" width="5" height="400" rx="2.5" fill="#3ECF8E"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace">
+    <text x="30" y="42" font-size="15" font-weight="700" fill="#61E2BE">$ whoami</text>
+    <text x="930" y="42" text-anchor="end" font-size="14" fill="#90A9B9">@fahrypratama17</text>
+    <text x="30" y="91" font-size="34" font-weight="700" fill="#F0F6FC">Fahry Pratama</text>
+    <text x="30" y="120" font-size="17" fill="#B3C4D0">Computer science student • software developer</text>
+    <rect x="30" y="143" width="900" height="1.5" fill="url(#rule)"/>
+    <!-- Left column -->
+    <g transform="translate(30 173)">
+      <path d="M0 0h22v22H0z" fill="#193A40" stroke="#2B706A" rx="5"/>
+      <path d="M6 8l5 4-5 4m8 0h3" fill="none" stroke="#65E0BD" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="34" y="15" font-size="13" fill="#7FD6C2" letter-spacing="1">ROLE</text>
+      <text x="0" y="50" font-size="20" font-weight="700" fill="#E7F1F8">Computer Science Student</text>
+      <text x="0" y="74" font-size="14" fill="#A9BBC8">Universitas Brawijaya</text>
+    </g>
+    <g transform="translate(30 270)">
+      <rect width="22" height="22" rx="5" fill="#17333C" stroke="#235669"/>
+      <path d="M9 5L4 11L9 17M13 5L18 11L13 17" fill="none" stroke="#76CEEA" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="34" y="15" font-size="13" fill="#76CEEA" letter-spacing="1">BUILDING</text>
+      <text x="0" y="50" font-size="20" font-weight="700" fill="#E7F1F8">Web Development</text>
+      <text x="0" y="74" font-size="14" fill="#A9BBC8">Software development &amp; engineering</text>
+    </g>
+    <!-- Right column -->
+    <path d="M478 173V344" stroke="#243440" stroke-width="1"/>
+    <g transform="translate(510 173)">
+      <rect width="22" height="22" rx="5" fill="#302D42" stroke="#575173"/>
+      <g fill="none" stroke="#C4B5FD" stroke-width="1.3" stroke-linecap="round">
+        <circle cx="7" cy="11" r="2"/><circle cx="15" cy="6" r="2"/><circle cx="15" cy="16" r="2"/><path d="M9 10l4-3M9 12l4 3"/>
+      </g>
+      <text x="34" y="15" font-size="13" fill="#C4B5FD" letter-spacing="1">EXPLORING</text>
+      <text x="0" y="50" font-size="20" font-weight="700" fill="#E7F1F8">AI &amp; Machine Learning</text>
+      <text x="0" y="74" font-size="14" fill="#A9BBC8">Learning through hands-on projects</text>
+    </g>
+    <g transform="translate(510 270)">
+      <rect width="22" height="22" rx="5" fill="#39321F" stroke="#6A5630"/>
+      <path d="M12 4l-6 9h6l-2 5 7-9h-6z" fill="#F3C969"/>
+      <text x="34" y="15" font-size="13" fill="#F3C969" letter-spacing="1">RUNTIME</text>
+      <text x="0" y="50" font-size="20" font-weight="700" fill="#E7F1F8">Building &amp; Debugging</text>
+      <text x="0" y="74" font-size="14" fill="#A9BBC8">Professional bug creator</text>
+    </g>
+    <path d="M30 359H930" stroke="#243440"/>
+    <text x="30" y="386" font-size="14" fill="#91A9B7">// Turns caffeine into code. Then asks why it works.</text>
+  </g>
+</svg>
